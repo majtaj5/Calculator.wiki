@@ -1,1 +1,2 @@
 - interface vs abstract class
+-Wiecej o $
